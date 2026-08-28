@@ -45,3 +45,6 @@ party, no liability is assumed towards any third party.
 ## Changes
 
 These terms may be updated at any time. The date above indicates the current version.
+
+## Contact
+28447495+joh-nnyS@users.noreply.github.com
